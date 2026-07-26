@@ -207,5 +207,3 @@ Items explicitly out of scope for v1: SEO ranking, content quality scoring, GUI,
 ---
 
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja)
-
-個人学習目的の閲覧・利用は自由。サービスとしての再販・商用利用は禁止。
